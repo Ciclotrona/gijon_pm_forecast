@@ -1,0 +1,55 @@
+case,H,window,n_train,model,RMSE,R2,bias,SS
+Gijón PM10,1,2020–Oct 2025 (all),29790,ARX,7.025,0.611,0.865,0.12
+Gijón PM10,1,2020–Oct 2025 (all),29790,Gradient boosting,6.761,0.64,1.006,0.153
+Gijón PM10,1,2022–Oct 2025 (no pandemic),19134,ARX,6.966,0.618,0.634,0.127
+Gijón PM10,1,2022–Oct 2025 (no pandemic),19134,Gradient boosting,6.832,0.632,0.896,0.144
+Gijón PM10,1,2023–Oct 2025,14156,ARX,6.925,0.622,0.381,0.132
+Gijón PM10,1,2023–Oct 2025,14156,Gradient boosting,6.813,0.635,0.387,0.146
+Gijón PM10,6,2020–Oct 2025 (all),27782,ARX,9.552,0.232,2.834,0.168
+Gijón PM10,6,2020–Oct 2025 (all),27782,Gradient boosting,9.268,0.277,2.905,0.193
+Gijón PM10,6,2022–Oct 2025 (no pandemic),17809,ARX,9.227,0.284,1.926,0.196
+Gijón PM10,6,2022–Oct 2025 (no pandemic),17809,Gradient boosting,8.868,0.338,1.975,0.227
+Gijón PM10,6,2023–Oct 2025,13179,ARX,9.134,0.298,1.2,0.204
+Gijón PM10,6,2023–Oct 2025,13179,Gradient boosting,8.915,0.331,1.113,0.223
+Gijón PM10,24,2020–Oct 2025 (all),29280,ARX,10.446,0.214,2.665,0.149
+Gijón PM10,24,2020–Oct 2025 (all),29280,Gradient boosting,10.635,0.185,2.762,0.134
+Gijón PM10,24,2022–Oct 2025 (no pandemic),18728,ARX,10.192,0.252,1.433,0.17
+Gijón PM10,24,2022–Oct 2025 (no pandemic),18728,Gradient boosting,10.813,0.158,2.146,0.119
+Gijón PM10,24,2023–Oct 2025,13879,ARX,10.101,0.265,0.469,0.177
+Gijón PM10,24,2023–Oct 2025,13879,Gradient boosting,10.256,0.242,0.632,0.164
+Gijón PM2.5,1,2020–Oct 2025 (all),29356,ARX,5.097,0.446,-0.076,0.123
+Gijón PM2.5,1,2020–Oct 2025 (all),29356,Gradient boosting,4.965,0.474,-0.045,0.146
+Gijón PM2.5,1,2022–Oct 2025 (no pandemic),18833,ARX,5.103,0.445,-0.156,0.122
+Gijón PM2.5,1,2022–Oct 2025 (no pandemic),18833,Gradient boosting,4.997,0.467,-0.086,0.14
+Gijón PM2.5,1,2023–Oct 2025,13859,ARX,5.111,0.443,-0.293,0.121
+Gijón PM2.5,1,2023–Oct 2025,13859,Gradient boosting,5.016,0.463,-0.282,0.137
+Gijón PM2.5,6,2020–Oct 2025 (all),27340,ARX,6.258,0.11,-0.021,0.223
+Gijón PM2.5,6,2020–Oct 2025 (all),27340,Gradient boosting,5.971,0.19,0.065,0.259
+Gijón PM2.5,6,2022–Oct 2025 (no pandemic),17496,ARX,6.236,0.116,-0.389,0.226
+Gijón PM2.5,6,2022–Oct 2025 (no pandemic),17496,Gradient boosting,6.04,0.171,-0.402,0.25
+Gijón PM2.5,6,2023–Oct 2025,12880,ARX,6.257,0.11,-0.723,0.223
+Gijón PM2.5,6,2023–Oct 2025,12880,Gradient boosting,6.284,0.102,-0.717,0.22
+Gijón PM2.5,24,2020–Oct 2025 (all),28795,ARX,6.327,0.133,-0.441,0.207
+Gijón PM2.5,24,2020–Oct 2025 (all),28795,Gradient boosting,6.383,0.117,-0.425,0.2
+Gijón PM2.5,24,2022–Oct 2025 (no pandemic),18384,ARX,6.352,0.126,-0.678,0.204
+Gijón PM2.5,24,2022–Oct 2025 (no pandemic),18384,Gradient boosting,6.3,0.14,-0.736,0.21
+Gijón PM2.5,24,2023–Oct 2025,13551,ARX,6.409,0.11,-0.941,0.197
+Gijón PM2.5,24,2023–Oct 2025,13551,Gradient boosting,6.482,0.09,-1.112,0.188
+Santander Centro PM10,1,2020–Oct 2025 (all),47191,ARX,7.928,0.685,0.057,0.09
+Santander Centro PM10,1,2020–Oct 2025 (all),47191,Gradient boosting,7.588,0.711,0.063,0.129
+Santander Centro PM10,1,2022–Oct 2025 (no pandemic),30099,ARX,7.932,0.685,-0.162,0.089
+Santander Centro PM10,1,2022–Oct 2025 (no pandemic),30099,Gradient boosting,7.658,0.706,-0.168,0.121
+Santander Centro PM10,1,2023–Oct 2025,21812,ARX,7.967,0.682,-0.366,0.085
+Santander Centro PM10,1,2023–Oct 2025,21812,Gradient boosting,7.952,0.683,-0.535,0.087
+Santander Centro PM10,6,2020–Oct 2025 (all),47085,ARX,10.885,0.405,0.079,0.167
+Santander Centro PM10,6,2020–Oct 2025 (all),47085,Gradient boosting,10.436,0.453,0.127,0.201
+Santander Centro PM10,6,2022–Oct 2025 (no pandemic),30022,ARX,10.946,0.398,-0.615,0.162
+Santander Centro PM10,6,2022–Oct 2025 (no pandemic),30022,Gradient boosting,10.686,0.427,-0.844,0.182
+Santander Centro PM10,6,2023–Oct 2025,21754,ARX,11.121,0.379,-1.238,0.149
+Santander Centro PM10,6,2023–Oct 2025,21754,Gradient boosting,11.065,0.385,-1.817,0.153
+Santander Centro PM10,24,2020–Oct 2025 (all),46939,ARX,12.253,0.24,-0.503,0.185
+Santander Centro PM10,24,2020–Oct 2025 (all),46939,Gradient boosting,12.399,0.222,-0.467,0.175
+Santander Centro PM10,24,2022–Oct 2025 (no pandemic),29931,ARX,12.315,0.232,-1.294,0.181
+Santander Centro PM10,24,2022–Oct 2025 (no pandemic),29931,Gradient boosting,12.728,0.18,-1.322,0.153
+Santander Centro PM10,24,2023–Oct 2025,21696,ARX,12.492,0.21,-2.059,0.169
+Santander Centro PM10,24,2023–Oct 2025,21696,Gradient boosting,12.956,0.15,-2.557,0.138
